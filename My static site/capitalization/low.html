@@ -1,0 +1,124 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Personal Site</title>
+        <link rel="stylesheet" href="css/index.css">
+    </head>
+    <body>
+        <div class="menu">
+            <header>
+                <div class="burger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <h2>Nepal Stock Exchange Data</h2>
+            </header>
+        </div>
+        
+        <nav>
+            <button class="tab-btn" onclick="window.location.href='../index.html'">Home</button>
+            <div class="dropdown-nav">
+                <button class="tab-btn">Capitalization</button>
+                <div class="dropdown-content">
+                    <a href="high.html">High Capitalization  </a>
+                    <a href="medium.html">Medium Capitalization</a>
+                    <a href="low.html">Low Capitalization  </a>
+                </div>
+            </div>        
+        </nav>
+        <main>
+        <h2>
+            Low Capitalization Stocks
+        </h2>
+        <table id="stockTable">
+            <tr> 
+                <th onclick="sortTable(0)">Symbol ⇅</th>
+                <th onclick="sortTable(1)">Share Outstanding ⇅</th>
+                <th onclick="sortTable(2)">Floated Shares ⇅</th>
+                <th onclick="sortTable(3)">Stock Holding ⇅</th> 
+            </tr>
+            <tr> <td>Aclbsl</td>  <td>3671434</td>  <td>1468573.64</td>   <td>0</td>  </tr>
+            <tr> <td>AHL</td>     <td>3400000</td>  <td>823200</td>       <td>0</td>  </tr>
+            <tr> <td>AKJCL</td>   <td>20000000</td> <td>20000000</td>     <td>0</td>  </tr>
+            <tr> <td>AVYAN</td>   <td>2500000</td>  <td>975000</td>       <td>0</td>  </tr>
+            <tr> <td>BARUN</td>   <td>10975566</td> <td>10975565.68</td>  <td>0</td>  </tr>
+            <tr> <td>BBC</td>     <td>491400</td>   <td>73710</td>        <td>0</td>  </tr>
+            <tr> <td>BEDC</td>    <td>5440534</td>  <td>1525377.87</td>   <td>0</td>  </tr>
+            <tr> <td>BFC</td>     <td>8904242</td>  <td>3561696.96</td>   <td>0</td>  </tr>
+            <tr> <td>BHPL</td>    <td>2500000</td>  <td>2500000.00</td>   <td>0</td>  </tr>
+            <tr> <td>BNHC</td>    <td>4000000</td>  <td>4000000.00</td>   <td>0</td>  </tr>
+            <tr> <td>CHL</td>     <td>7739550</td>  <td>7739550.00</td>   <td>0</td>  </tr>
+            <tr> <td>CKHL</td>    <td>4000000</td>  <td>979300.00</td>    <td>0</td>  </tr>
+            <tr> <td>DHPL</td>    <td>2640000</td>  <td>2640000.00</td>   <td>0</td>  </tr>
+            <tr> <td>DLBS</td>    <td>1331000</td>  <td>427251.00</td>    <td>0</td>  </tr>
+            <tr> <td>DOLTI</td>   <td>5364860</td>  <td>1587999.00</td>   <td>0</td>  </tr>
+            <tr> <td>EHPL</td>    <td>6200000</td>  <td>6200000.00</td>   <td>0</td>  </tr>
+            <tr> <td>GHL</td>     <td>16500000</td> <td>16500000.00</td>  <td>0</td>  </tr>
+            <tr> <td>GLBSL</td>   <td>1158530</td>  <td>373741.76</td>    <td>0</td>  </tr>
+            <tr> <td>GMFBS</td>   <td>1515545</td>  <td>490582.02</td>    <td>0</td>  </tr>
+            <tr> <td>HHL</td>     <td>10950000</td> <td>10950000.00</td>  <td>0</td>  </tr>
+            <tr> <td>HIMSTAR</td> <td>3730000</td>  <td>1119000.00</td>   <td>0</td>  </tr>
+            <tr> <td>HLBSL</td>   <td>3198182</td>  <td>1567109.18</td>   <td>0</td>  </tr>
+            <tr> <td>IHL</td>     <td>6000000</td>  <td>1463297.00</td>   <td>0</td>  </tr>
+            <tr> <td>JFL</td>     <td>6904728</td>  <td>3383316.92</td>   <td>0</td>  </tr>
+            <tr> <td>JOSHI</td>   <td>6128100</td>  <td>6128100.00</td>   <td>0</td>  </tr>
+            <tr> <td>JSLBB</td>   <td>1700919</td>  <td>765413.55</td>    <td>0</td>  </tr>
+            <tr> <td>KBSH</td>    <td>1474597</td>  <td>144511.51</td>    <td>0</td>  </tr>
+            <tr> <td>KKHC</td>    <td>8854937</td>  <td>8854937.00</td>   <td>0</td>  </tr>
+            <tr> <td>MABEL</td>   <td>3858240</td>  <td>1890537.60</td>   <td>0</td>  </tr>
+            <tr> <td>MAKAR</td>   <td>7600000</td>  <td>1569372.00</td>   <td>0</td>  </tr>
+            <tr> <td>MCHL</td>    <td>5425833</td>  <td>1099531.00</td>   <td>0</td>  </tr>
+            <tr> <td>MEHL</td>    <td>8000000</td>  <td>2576620.00</td>   <td>0</td>  </tr>
+            <tr> <td>MHCL</td>    <td>8025000</td>  <td>2673930.00</td>   <td>0</td>  </tr>
+            <tr> <td>MHL</td>     <td>6467671</td>  <td>6467670.85</td>   <td>0</td>  </tr>
+            <tr> <td>MHNL</td>    <td>12500000</td> <td>12500000.00</td>  <td>0</td>  </tr>
+            <tr> <td>MKHC</td>    <td>10000000</td> <td>2352000.00</td>   <td>0</td>  </tr>
+            <tr> <td>MKHL</td>    <td>3921568</td>  <td>1498823.20</td>   <td>0</td>  </tr>
+            <tr> <td>MKJC</td>    <td>3763198</td>  <td>3763198.24</td>   <td>0</td>  </tr>
+            <tr> <td>MLBBL</td>   <td>2239331</td>  <td>895732.57</td>    <td>0</td>  </tr>
+            <tr> <td>MLBS </td>   <td>1093750</td>  <td>393750.00</td>    <td>0</td>  </tr>
+            <tr> <td>MLBSL</td>   <td>2175625</td>  <td>870250.00</td>    <td>0</td>  </tr>
+            <tr> <td>MPFL</td>    <td>6102000</td>  <td>2989980.00</td>   <td>0</td>  </tr>
+            <tr> <td>NADEP</td>   <td>4857600</td>  <td>1457280.00</td>   <td>0</td>  </tr>
+            <tr> <td>NESDO</td>   <td>2913375</td>  <td>946846.88</td>    <td>0</td>  </tr>
+            <tr> <td>NHDL</td>    <td>4231344</td>  <td>4231343.63</td>   <td>0</td>  </tr>
+            <tr> <td>NLO</td>     <td>874352</td>   <td>285913.16</td>    <td>0</td>  </tr>
+            <tr> <td>NRM</td>     <td>9675000</td>  <td>4178880.00</td>   <td>0</td>  </tr>
+            <tr> <td>PFL</td>     <td>10825566</td> <td>4330226.40</td>   <td>0</td>  </tr>
+            <tr> <td>PMHPL</td>   <td>11000000</td> <td>11000000.00</td>  <td>0</td>  </tr>
+            <tr> <td>PPCL</td>    <td>9625000</td>  <td>9625000.00</td>   <td>0</td>  </tr>
+            <tr> <td>PPL</td>     <td>9489000</td>  <td>9489000.00</td>   <td>0</td>  </tr>
+            <tr> <td>PROFL</td>   <td>8481060</td>  <td>4155719.40</td>   <td>0</td>  </tr>
+            <tr> <td>RAWA</td>    <td>2800000</td>  <td>737283.00</td>    <td>0</td>  </tr>
+            <tr> <td>RHGCL</td>   <td>12255876</td> <td>12255876.00</td>  <td>52</td>  </tr>
+            <tr> <td>RURU</td>    <td>6240544</td>  <td>6240544.24</td>   <td>0</td>  </tr>
+            <tr> <td>SFCL</td>    <td>8189115</td>  <td>3327237.42</td>   <td>0</td>  </tr>
+            <tr> <td>SHLB</td>    <td>1093750</td>  <td>393750.00</td>    <td>0</td>  </tr>
+            <tr> <td>SINDU</td>   <td>5574561</td>  <td>2731534.73</td>   <td>0</td>  </tr>
+            <tr> <td>SLBSL</td>   <td>1708050</td>  <td>518393.17</td>    <td>0</td>  </tr>
+            <tr> <td>SMB</td>     <td>1224434</td>  <td>367330.35</td>    <td>0</td>  </tr>
+            <tr> <td>SMFBS</td>   <td>1534441</td>  <td>492709.08</td>    <td>0</td>  </tr>
+            <tr> <td>SMH</td>     <td>5350000</td>  <td>524300.00</td>    <td>0</td>  </tr>
+            <tr> <td>SPC</td>     <td>5000000</td>  <td>5000000.00</td>   <td>0</td>  </tr>
+            <tr> <td>SPHL</td>    <td>3000000</td>  <td>3000000.00</td>   <td>0</td>  </tr>
+            <tr> <td>SPL</td>     <td>2000000</td>  <td>568970.00</td>    <td>0</td>  </tr>
+            <tr> <td>SSHL</td>    <td>18541483</td> <td>18541483.00</td>  <td>0</td>  </tr>
+            <tr> <td>SWASTIK</td> <td>577500</td>   <td>231000.00</td>    <td>0</td>  </tr>
+            <tr> <td>TPC</td>     <td>8000000</td>  <td>8000000.00</td>   <td>0</td>  </tr>
+            <tr> <td>TSHL</td>    <td>4925000</td>  <td>723975.00</td>    <td>0</td>  </tr>
+            <tr> <td>UHEWA</td>   <td>5000000</td>  <td>5000000.00</td>   <td>0</td>  </tr>
+            <tr> <td>ULBSL</td>   <td>1061480</td>  <td>382132.80</td>    <td>0</td>  </tr>
+            <tr> <td>ULHC</td>    <td>5098040</td>  <td>2251515.00</td>   <td>0</td>  </tr>
+            <tr> <td>UMRH</td>    <td>4608240</td>  <td>4608240.00</td>   <td>0</td>  </tr>
+            <tr> <td>UNHPL</td>   <td>7500000</td>  <td>7500000.00</td>   <td>0</td>  </tr>
+            <tr> <td>UNLB</td>    <td>1485750</td>  <td>713160.00</td>    <td>0</td>  </tr>
+            <tr> <td>USHL</td>    <td>2200000</td>  <td>637100.00</td>    <td>0</td>  </tr>
+            <tr> <td>USLB</td>    <td>2468657</td>  <td>927968.32</td>    <td>0</td>  </tr>
+            <tr> <td>WNLB</td>    <td>843406</td>   <td>253021.65</td>    <td>0</td>  </tr>
+        </table>
+        </main>
+        <script src="js/sortlow.js"></script>
+    </body>
+</html>
